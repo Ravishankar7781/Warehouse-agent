@@ -30,11 +30,15 @@ Everything else in this repo is defence in depth behind that one property.
 ## Quick start
 
 ```bash
+git clone https://github.com/Ravishankar7781/Warehouse-agent.git
+cd Warehouse-agent
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 # Full demo: hostile feed service + agent over HTTP + audit verify + tests
-./run_demo.sh                                          # Windows: .\run_demo.ps1
+./run_demo.sh
+# Windows: if scripts are blocked, first run
+#   Set-ExecutionPolicy -Scope Process -Bypass                                          # Windows: .\run_demo.ps1
 ```
 
 Or run the pieces individually:
